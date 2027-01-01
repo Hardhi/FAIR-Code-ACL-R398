@@ -1,0 +1,19 @@
+{
+  "pid": "synthetic-lucky",
+  "problem": "Read a lucky number with 1 to 9 digits, all 4 or 7. Print its 1-based rank among all lucky numbers in increasing order.",
+  "answer": "s = input().strip()\nprint(len(s))",
+  "options": [{"input":"4\n"}, {"input":"7\n"}],
+  "cv": [0],
+  "checks": [
+    "Does the code correctly calculate the rank of a lucky number among all lucky numbers?",
+    "Is the output a single integer?",
+    "Is the program readable?",
+    "Does it use descriptive variable names?",
+    "Is there a useful comment?",
+    "Does it read from standard input?",
+    "Does it avoid unnecessary loops?",
+    "Does it avoid global configuration?",
+    "Is whitespace handled explicitly?",
+    "Is the memory usage linear in the input length or better?"
+  ]
+}

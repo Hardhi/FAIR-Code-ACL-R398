@@ -1,0 +1,4 @@
+# Data and replay hashes are byte-sensitive.
+* -text
+*.jsonl -diff
+*.json -diff
