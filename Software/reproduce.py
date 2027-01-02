@@ -30,7 +30,7 @@ def difficulty():
     counts = json.loads((DATA/"difficulty/error_counts.json").read_bytes())
     order = ("Easy","Medium","Hard")
     assert set(counts)=={"direct","debate","codejudge","checkeval","legacy_paper_only"}
-    print("\nTable 10 / Figure 7 (archived protocol only, not R398)")
+    print("\nTable 10 / Figure 7 (archived protocol only, not R410)")
     print("MAE: Easy (2107), Medium (1472), Hard (2364)")
     for method, groups in counts.items():
         assert set(groups)==set(order)
@@ -45,7 +45,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--replay", action="store_true", help="check controlled decisions from all call records")
     p.add_argument("--stats", action="store_true", help="six paired tests; requires NumPy")
-    p.add_argument("--smoke", action="store_true", help="also exercise R398 using a synthetic scripted example")
+    p.add_argument("--smoke", action="store_true", help="also exercise R410 using a synthetic scripted example")
     args=p.parse_args()
     verify()
     from replay import replay
@@ -60,7 +60,7 @@ def main():
     print("Table 11: the published CodeBERT Hit@1 uses two rounding steps; see README.")
     if args.smoke:
         sys.stdout.flush()
-        subprocess.run([sys.executable,"-B",str(HERE/"R398"/"demo.py")],check=True)
+        subprocess.run([sys.executable,"-B",str(HERE/"R410"/"smoke410.py")],check=True)
     print("Released checks passed.")
 
 if __name__ == "__main__":
